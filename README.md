@@ -1,4 +1,5 @@
 
+
   Gerenciador de Despesas no Terminal com Exportação para PDF
 
   
@@ -38,3 +39,5 @@ Personalização: O formato da tabela no terminal é definido no parâmetro tabl
 Obs: Para melhor observação, recomendo instalar a extensão: "vscode-pdf". 
 
 
+
+<img width="1032" height="762" alt="imgg" src="https://github.com/user-attachments/assets/bcf79836-55b8-4611-bead-95acdaeb8ecb" />
