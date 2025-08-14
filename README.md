@@ -38,4 +38,3 @@ Personalização: O formato da tabela no terminal é definido no parâmetro tabl
 Obs: Para melhor observação, recomendo instalar a extensão: "vscode-pdf". 
 
 
-<img width="1283" height="962" alt="img2" src="https://github.com/user-attachments/assets/2ae0c885-719a-43b8-b64c-733a21b43be5" />
