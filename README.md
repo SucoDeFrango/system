@@ -8,25 +8,25 @@ Este projeto é um gerenciador simples de despesas em Python que permite ao usu�
 Ele funciona diretamente no terminal e organiza os dados em formato de tabela usando a biblioteca tabulate.
 Também oferece a opção de gerar um relatório em PDF formatado com a biblioteca FPDF.
 
-🔹             Funcionalidades
+ <h2 align="center"> Funcionalidades </h2>
 
-Adicionar despesas informando descrição, categoria e valor.
+🔹Adicionar despesas informando descrição, categoria e valor.
 
-Listar despesas no terminal em formato de tabela organizada.
+🔹Listar despesas no terminal em formato de tabela organizada.
 
-Cálculo automático do total de despesas cadastradas.
+🔹Cálculo automático do total de despesas cadastradas.
 
-Exportar relatório em PDF com cabeçalho e tabela formatada.
+🔹Exportar relatório em PDF com cabeçalho e tabela formatada.
 
-Layout da tabela no terminal personalizável (ex.: grid, rounded_grid, fancy_grid, etc.).
+🔹Layout da tabela no terminal personalizável (ex.: grid, rounded_grid, fancy_grid, etc.).
 
-📦           Bibliotecas utilizadas
+<h2 align="center"> Bibliotecas utilizadas </h2> 
 
 tabulate → para exibir dados organizados no terminal.
 
 fpdf → para gerar relatórios PDF.
 
-🛠 Como funciona
+<h2 align="center"> Como funciona </h2> 
 
 Cadastro das despesas: O usuário informa descrição, categoria e valor, que são armazenados em uma lista.
 
