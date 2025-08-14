@@ -1,7 +1,7 @@
 
 
-  Gerenciador de Despesas no Terminal com Exportação para PDF
-
+ <h1 align="center"> Gerenciador de Despesas no Terminal com Exportação para PDF
+ </h1> 
   
 
 Este projeto é um gerenciador simples de despesas em Python que permite ao usuário registrar, visualizar e exportar seus gastos.
